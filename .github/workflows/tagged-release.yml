@@ -30,6 +30,7 @@ env:
 
 jobs:
   build_and_release:
+    if: github.repository == 'ChatGPTBox-dev/chatGPTBox'
     runs-on: macos-14
 
     steps:
